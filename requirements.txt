@@ -4,6 +4,7 @@ matplotlib
 seaborn
 scikit-learn
 scipy
+statsmodels
 openpyxl
 mlxtend
 jupyter

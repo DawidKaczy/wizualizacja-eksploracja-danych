@@ -21,6 +21,7 @@ cw-XX/
 | `cw-05` | Selekcja cech — χ² |
 | `cw-06` | Matplotlib |
 | `cw-07` | Selekcja zmiennych — Random Forest |
+| `cw-08` | Seaborn — `Toxins5` (ćw. 15/16) |
 
 ## Setup
 
