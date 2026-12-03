@@ -8,3 +8,5 @@ statsmodels
 openpyxl
 mlxtend
 jupyter
+plotly
+dash
